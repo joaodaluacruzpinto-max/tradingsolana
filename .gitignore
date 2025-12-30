@@ -1,0 +1,17 @@
+# Seguridad: No subir llaves ni secretos
+.env
+
+# Base de datos local y Logs
+*.db
+*.log
+
+# Archivos temporales de Python y Gráficos
+__pycache__/
+*.pyc
+chart.png
+temp_chart.png
+
+# Entornos virtuales
+venv/
+.venv/
+env/

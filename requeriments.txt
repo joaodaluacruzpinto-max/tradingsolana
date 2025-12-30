@@ -1,0 +1,6 @@
+pyTelegramBotAPI
+ccxt
+pandas_ta
+scipy
+matplotlib
+python-dotenv
